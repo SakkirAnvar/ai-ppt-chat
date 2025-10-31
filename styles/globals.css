@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities */
+html, body, #__next { height: 100%; }
+body { @apply bg-slate-50 text-slate-900 antialiased; }
+.container { @apply max-w-6xl mx-auto px-6 py-8; }
+.chat-window { @apply bg-white border border-slate-100 rounded-lg p-6 min-h-[360px] overflow-auto; }
+.json-preview { @apply bg-slate-900 text-sky-100 p-4 rounded-lg max-h-72 overflow-auto font-mono text-sm; }
+.small { @apply text-sm text-slate-500; }
